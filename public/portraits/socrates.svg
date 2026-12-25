@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <radialGradient id="bgS" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#E8D9B0"/>
+      <stop offset="60%" stop-color="#9E8456"/>
+      <stop offset="100%" stop-color="#5C4828"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bgS)"/>
+  <!-- 圣托里尼远山轮廓 -->
+  <path d="M0,140 Q40,118 80,134 T160,124 Q200,118 200,140 L200,200 L0,200 Z" fill="#1F4E79" opacity="0.55"/>
+  <path d="M0,160 Q60,148 120,160 T200,156 L200,200 L0,200 Z" fill="#143E62" opacity="0.7"/>
+  <!-- 神庙圆顶剪影 -->
+  <g opacity="0.8" stroke="#FAFAFA" stroke-width="1.5" fill="none">
+    <rect x="30" y="125" width="36" height="14"/>
+    <path d="M30,125 L48,108 L66,125"/>
+  </g>
+  <!-- 大字首字 -->
+  <text x="100" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="86" font-weight="700" fill="#0F2230" opacity="0.92">S</text>
+  <!-- 印章小印 -->
+  <rect x="148" y="148" width="20" height="20" fill="#A02E22" transform="rotate(-6 158 158)"/>
+  <text x="158" y="162" text-anchor="middle" font-family="serif" font-size="11" fill="#F8F4EA" font-weight="700" transform="rotate(-6 158 158)">问</text>
+</svg>

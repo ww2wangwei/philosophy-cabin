@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="bgZ" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#D7CDB4"/>
+      <stop offset="60%" stop-color="#83A48D"/>
+      <stop offset="100%" stop-color="#3F5C46"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bgZ)"/>
+  <!-- 山影带 -->
+  <path d="M0,118 L60,98 L120,110 L200,95 L200,200 L0,200 Z" fill="#5E715A" opacity="0.6"/>
+  <path d="M0,148 L80,130 L160,138 L200,128 L200,200 L0,200 Z" fill="#3F5C46" opacity="0.8"/>
+  <!-- 一棵孤松 -->
+  <g stroke="#0F2230" stroke-width="2" fill="none">
+    <path d="M40,170 L40,108" stroke-linecap="round"/>
+    <ellipse cx="32" cy="106" rx="14" ry="9" fill="#3F5C46"/>
+    <ellipse cx="50" cy="98" rx="14" ry="9" fill="#3F5C46"/>
+  </g>
+  <!-- 蝴蝶 -->
+  <g transform="translate(150,82)">
+    <path d="M0,0 Q-12,-10 -22,-2 Q-12,2 0,0" fill="#B8924B"/>
+    <path d="M0,0 Q12,-10 22,-2 Q12,2 0,0" fill="#B8924B"/>
+    <line x1="0" y1="0" x2="0" y2="6" stroke="#1C1A17"/>
+  </g>
+  <!-- 大字 -->
+  <text x="100" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="86" font-weight="700" fill="#0F2230" opacity="0.88">Z</text>
+  <rect x="148" y="148" width="20" height="20" fill="#A02E22" transform="rotate(-6 158 158)"/>
+  <text x="158" y="162" text-anchor="middle" font-family="serif" font-size="11" fill="#F8F4EA" font-weight="700" transform="rotate(-6 158 158)">蝶</text>
+</svg>

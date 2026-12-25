@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <radialGradient id="bgN" cx="50%" cy="55%" r="65%">
+      <stop offset="0%" stop-color="#D4624A"/>
+      <stop offset="60%" stop-color="#7E2F23"/>
+      <stop offset="100%" stop-color="#2A0E08"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bgN)"/>
+  <!-- 闪电 -->
+  <path d="M30,30 L60,80 L42,90 L80,150" stroke="#FFE08A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M170,30 L140,80 L160,90 L130,140" stroke="#FFE08A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- 山脊线 -->
+  <path d="M0,170 L60,150 L120,160 L200,148 L200,200 L0,200 Z" fill="#1A0807" opacity="0.75"/>
+  <text x="100" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="84" font-weight="700" fill="#FFE08A" opacity="0.92">N</text>
+  <rect x="148" y="148" width="20" height="20" fill="#A02E22" transform="rotate(-6 158 158)"/>
+  <text x="158" y="162" text-anchor="middle" font-family="serif" font-size="11" fill="#F8F4EA" font-weight="700" transform="rotate(-6 158 158)">锤</text>
+</svg>

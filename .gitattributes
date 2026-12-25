@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+android/gradlew text eol=lf
+*.bat text eol=crlf
+*.webp -text
+*.png -text
+*.mp3 -text
+*.wav -text
+*.jar -text
